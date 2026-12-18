@@ -3,7 +3,7 @@ const addonConfig = {
     directoryName: 'yandex-code',
     name: 'Yandex.Code',
     description: 'вайбкод но в я.музыке',
-    version: '0.1.0',
+    version: '0.1.1',
     author: ['itzdanti', 'hqzem6790'],
     image: '',
     banner: '',

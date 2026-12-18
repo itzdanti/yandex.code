@@ -107,6 +107,7 @@ export function CodeModal({ controller }: RenderModalProps) {
     const [status, setStatus] = useState<StatusResult | null>(null)
     const [providerOverride, setProviderOverride] = useState('')
     const [modelOverride, setModelOverride] = useState('')
+    const [thinkingDots, setThinkingDots] = useState(1)
 
     const listRef = useRef<HTMLDivElement>(null)
     const inputRef = useRef<HTMLTextAreaElement>(null)
@@ -217,6 +218,15 @@ export function CodeModal({ controller }: RenderModalProps) {
     useEffect(() => {
         inputRef.current?.focus()
     }, [])
+
+    useEffect(() => {
+        if (!busy) {
+            setThinkingDots(1)
+            return
+        }
+        const timer = window.setInterval(() => setThinkingDots(dots => (dots % 3) + 1), 400)
+        return () => window.clearInterval(timer)
+    }, [busy])
 
     useEffect(() => {
         const onKeyDown = (event: KeyboardEvent) => {
@@ -495,7 +505,7 @@ export function CodeModal({ controller }: RenderModalProps) {
                         <div className="yc-msg-body">
                             <div className="yc-msg-role">Yandex.Code</div>
                             <div className="yc-msg-content">
-                                <div className="yc-thinking">думает...</div>
+                                <div className="yc-thinking">{`думает${'.'.repeat(thinkingDots)}`}</div>
                             </div>
                         </div>
                     </div>

@@ -235,17 +235,6 @@
 
 .yc-thinking {
     color: var(--yc-muted);
-    animation: yc-pulse 1.2s ease-in-out infinite;
-}
-
-@keyframes yc-pulse {
-    0%,
-    100% {
-        opacity: 0.35;
-    }
-    50% {
-        opacity: 1;
-    }
 }
 
 .yc-composer {
