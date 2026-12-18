@@ -1,13 +1,15 @@
-import { defineAddonSettings, SettingType } from '@pulsesync/addon-sdk'
+import { SettingType, defineAddonSettings } from '@pulsesync/addon-sdk'
 
-export const settings = defineAddonSettings(
+export const settings = defineAddonSettings([
     {
-        enabled: {
-            type: SettingType.BOOLEAN,
-            name: 'Включить кнопку',
-            description: 'Показывает компонент аддона в интерфейсе.',
-            default: true,
+        title: 'Основные',
+        items: {
+            enabled: {
+                type: SettingType.BOOLEAN,
+                name: 'Показывать кнопку Yandex.Code',
+                description: 'Кнопка в панели плеера открывает клиент Yandex.Code.',
+                default: true,
+            },
         },
     },
-    { title: 'Основные' },
-)
+])

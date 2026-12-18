@@ -1,0 +1,324 @@
+/*
+ * This Source Code Form is subject to the terms of the Mozilla Public
+ * License, v. 2.0. If a copy of the MPL was not distributed with this
+ * file, You can obtain one at https://mozilla.org/MPL/2.0/.
+ *
+ * Copyright (c) 2026 itzdanti
+ */
+.yc-root {
+    --yc-bg: #0d0d0f;
+    --yc-panel: #121214;
+    --yc-panel-soft: #17171a;
+    --yc-border: #2b2b31;
+    --yc-border-soft: #1f1f24;
+    --yc-text: #e9e7e3;
+    --yc-muted: #8c8c95;
+    --yc-accent: #d97757;
+    --yc-green: #7ec699;
+    --yc-red: #e06c75;
+
+    box-sizing: border-box;
+    width: min(760px, calc(100vw - 48px));
+    height: min(560px, calc(100vh - 48px));
+    min-height: 360px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    background: var(--yc-bg);
+    color: var(--yc-text);
+    border: 1px solid var(--yc-border);
+    border-radius: 12px;
+    font-family: 'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace;
+    font-size: 13px;
+    line-height: 1.5;
+    text-align: left;
+}
+
+.yc-root *,
+.yc-root *::before,
+.yc-root *::after {
+    box-sizing: border-box;
+}
+
+.yc-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    padding: 10px 14px;
+    background: var(--yc-panel);
+    border-bottom: 1px solid var(--yc-border);
+}
+
+.yc-brand {
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    color: var(--yc-text);
+}
+
+.yc-logo {
+    color: var(--yc-accent);
+    margin-right: 4px;
+}
+
+.yc-header-right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+}
+
+.yc-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--yc-muted);
+    font-size: 11px;
+    white-space: nowrap;
+}
+
+.yc-status.yc-online {
+    color: var(--yc-green);
+}
+
+.yc-status.yc-offline {
+    color: var(--yc-red);
+}
+
+.yc-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--yc-muted);
+}
+
+.yc-online .yc-dot {
+    background: var(--yc-green);
+    box-shadow: 0 0 6px rgba(126, 198, 153, 0.8);
+}
+
+.yc-offline .yc-dot {
+    background: var(--yc-red);
+    box-shadow: 0 0 6px rgba(224, 108, 117, 0.8);
+}
+
+.yc-chip {
+    max-width: 280px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    padding: 1px 9px;
+    border: 1px solid var(--yc-border);
+    border-radius: 999px;
+    color: var(--yc-muted);
+    font-size: 11px;
+    background: var(--yc-panel-soft);
+}
+
+.yc-banner {
+    padding: 7px 14px;
+    background: rgba(224, 108, 117, 0.12);
+    border-bottom: 1px solid rgba(224, 108, 117, 0.25);
+    color: var(--yc-red);
+    font-size: 12px;
+}
+
+.yc-messages {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    padding: 14px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    scrollbar-width: thin;
+    scrollbar-color: #3a3a42 transparent;
+}
+
+.yc-messages::-webkit-scrollbar {
+    width: 8px;
+}
+
+.yc-messages::-webkit-scrollbar-thumb {
+    background: #34343c;
+    border-radius: 4px;
+}
+
+.yc-messages::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.yc-welcome {
+    margin: auto;
+    max-width: 540px;
+    padding: 20px 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    color: var(--yc-muted);
+}
+
+.yc-welcome-title {
+    color: var(--yc-accent);
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.yc-msg {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+}
+
+.yc-msg-gutter {
+    flex: 0 0 14px;
+    color: var(--yc-muted);
+    font-weight: 700;
+    user-select: none;
+    line-height: 1.5;
+}
+
+.yc-msg-assistant .yc-msg-gutter {
+    color: var(--yc-accent);
+}
+
+.yc-msg-error .yc-msg-gutter {
+    color: var(--yc-red);
+}
+
+.yc-msg-body {
+    min-width: 0;
+    flex: 1;
+}
+
+.yc-msg-role {
+    color: var(--yc-muted);
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin-bottom: 2px;
+}
+
+.yc-msg-user .yc-msg-role {
+    color: #a9a9b2;
+}
+
+.yc-msg-error .yc-msg-content {
+    color: var(--yc-red);
+}
+
+.yc-msg-content {
+    color: var(--yc-text);
+    overflow-wrap: anywhere;
+}
+
+.yc-text {
+    white-space: pre-wrap;
+}
+
+.yc-code {
+    margin: 8px 0 2px;
+    padding: 10px 12px;
+    background: var(--yc-panel-soft);
+    border: 1px solid var(--yc-border-soft);
+    border-radius: 6px;
+    overflow-x: auto;
+    color: #d8d8de;
+    font-size: 12px;
+    line-height: 1.45;
+}
+
+.yc-code code {
+    font-family: inherit;
+}
+
+.yc-thinking {
+    color: var(--yc-muted);
+    animation: yc-pulse 1.2s ease-in-out infinite;
+}
+
+@keyframes yc-pulse {
+    0%,
+    100% {
+        opacity: 0.35;
+    }
+    50% {
+        opacity: 1;
+    }
+}
+
+.yc-composer {
+    display: flex;
+    align-items: flex-end;
+    gap: 8px;
+    padding: 10px 14px;
+    background: var(--yc-panel);
+    border-top: 1px solid var(--yc-border);
+}
+
+.yc-prompt {
+    color: var(--yc-accent);
+    font-weight: 700;
+    line-height: 20px;
+    padding: 6px 0;
+}
+
+.yc-input {
+    flex: 1;
+    min-width: 0;
+    min-height: 30px;
+    max-height: 120px;
+    resize: none;
+    overflow-y: auto;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: var(--yc-text);
+    caret-color: var(--yc-accent);
+    font: inherit;
+    line-height: 20px;
+    padding: 6px 0;
+}
+
+.yc-input::placeholder {
+    color: #6d6d76;
+}
+
+.yc-input:disabled {
+    opacity: 0.6;
+}
+
+.yc-send {
+    flex: 0 0 auto;
+    height: 30px;
+    padding: 0 12px;
+    border: none;
+    border-radius: 6px;
+    background: var(--yc-accent);
+    color: #141416;
+    font: inherit;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.yc-send:hover:not(:disabled) {
+    background: #e08363;
+}
+
+.yc-send:disabled {
+    opacity: 0.35;
+    cursor: default;
+}
+
+.yc-footer {
+    padding: 6px 14px;
+    background: var(--yc-bg);
+    border-top: 1px solid var(--yc-border-soft);
+    color: #6d6d76;
+    font-size: 11px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}

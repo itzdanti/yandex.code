@@ -909,21 +909,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"pulsesync-example-addon@workspace:.":
-  version: 0.0.0-use.local
-  resolution: "pulsesync-example-addon@workspace:."
-  dependencies:
-    "@pulsesync/addon-sdk": "npm:0.20.1"
-    "@types/node": "npm:26.6.6"
-    "@types/react": "npm:19.3.0"
-    "@vitejs/plugin-react": "npm:6.3.0"
-    oxfmt: "npm:0.79.0"
-    react: "npm:19.3.1"
-    typescript: "npm:7.0.2"
-    vite: "npm:8.3.8"
-  languageName: unknown
-  linkType: soft
-
 "react@npm:19.3.1":
   version: 19.3.1
   resolution: "react@npm:19.3.1"
@@ -1275,3 +1260,18 @@ __metadata:
   checksum: 10c0/a499c81ce6d4a1d260d4ea0f6d49ab4da09681e32c3f0472dee16667ed69d01dae63a3b81745a24bd78476ec4fcf856114cb4896ace738e01da34b2c42235416
   languageName: node
   linkType: hard
+
+"yandex-code@workspace:.":
+  version: 0.0.0-use.local
+  resolution: "yandex-code@workspace:."
+  dependencies:
+    "@pulsesync/addon-sdk": "npm:0.20.1"
+    "@types/node": "npm:26.6.6"
+    "@types/react": "npm:19.3.0"
+    "@vitejs/plugin-react": "npm:6.3.0"
+    oxfmt: "npm:0.79.0"
+    react: "npm:19.3.1"
+    typescript: "npm:7.0.2"
+    vite: "npm:8.3.8"
+  languageName: unknown
+  linkType: soft

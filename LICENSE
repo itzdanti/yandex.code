@@ -1,299 +1,373 @@
-PulseSync Addon Development License 1.1
+Mozilla Public License Version 2.0
+==================================
+
+1. Definitions
+--------------
+
+1.1. "Contributor"
+    means each individual or legal entity that creates, contributes to
+    the creation of, or owns Covered Software.
+
+1.2. "Contributor Version"
+    means the combination of the Contributions of others (if any) used
+    by a Contributor and that particular Contributor's Contribution.
+
+1.3. "Contribution"
+    means Covered Software of a particular Contributor.
+
+1.4. "Covered Software"
+    means Source Code Form to which the initial Contributor has attached
+    the notice in Exhibit A, the Executable Form of such Source Code
+    Form, and Modifications of such Source Code Form, in each case
+    including portions thereof.
+
+1.5. "Incompatible With Secondary Licenses"
+    means
+
+    (a) that the initial Contributor has attached the notice described
+        in Exhibit B to the Covered Software; or
 
-Version 1.1 - 21 August 2026
+    (b) that the Covered Software was made available under the terms of
+        version 1.1 or earlier of the License, but not also under the
+        terms of a Secondary License.
 
-Copyright © 2026 Матвиенко Артём Евгеньевич.
-All rights reserved except as expressly granted by this License.
+1.6. "Executable Form"
+    means any form of the work other than Source Code Form.
 
-This License applies only to materials expressly distributed under it. Third-party materials remain subject to their respective licenses.
+1.7. "Larger Work"
+    means a work that combines Covered Software with other material, in
+    a separate file or files, that is not Covered Software.
 
-1. LEGAL NATURE AND ACCEPTANCE
+1.8. "License"
+    means this document.
 
-1.1. For purposes of this License, the “Licensor” means Матвиенко Артём Евгеньевич to the extent that he holds the exclusive rights in the applicable PulseSync Materials, except where another rightsholder is expressly identified.
+1.9. "Licensable"
+    means having the right to grant, to the maximum extent possible,
+    whether at the time of the initial grant or subsequently, any and
+    all of the rights conveyed by this License.
 
-1.2. “PulseSync” means the PulseSync software project and software platform operated under the PulseSync designation.
+1.10. "Modifications"
+    means any of the following:
 
-1.3. This License is intended to constitute an open license (открытая лицензия) within the meaning of Article 1286.1 of the Civil Code of the Russian Federation and grants a simple (non-exclusive), royalty-free license only within the limits expressly stated herein.
+    (a) any file in Source Code Form that results from an addition to,
+        deletion from, or modification of the contents of Covered
+        Software; or
 
-1.4. The terms of this License are addressed to an indefinite number of persons and are made available for review before use of the PulseSync Materials.
+    (b) any new file in Source Code Form that contains any Covered
+        Software.
 
-1.5. You accept this License by exercising any right in the PulseSync Materials or Derived PulseSync Materials that, in the absence of this License or another applicable authorization, would require the consent of the rightsholder, including reproduction, modification, adaptation, preparation of a derivative work, incorporation into other software, or distribution.
+1.11. "Patent Claims" of a Contributor
+    means any patent claim(s), including without limitation, method,
+    process, and apparatus claims, in any patent Licensable by such
+    Contributor that would be infringed, but for the grant of the
+    License, by the making, using, selling, offering for sale, having
+    made, import, or transfer of either its Contributions or its
+    Contributor Version.
 
-1.6. Merely viewing, reading, or evaluating publicly accessible materials does not by itself constitute acceptance where such activity does not require authorization from the rightsholder.
+1.12. "Secondary License"
+    means either the GNU General Public License, Version 2.0, the GNU
+    Lesser General Public License, Version 2.1, the GNU Affero General
+    Public License, Version 3.0, or any later versions of those
+    licenses.
 
-1.7. All permissions granted under this License are subject to, and expressly conditioned upon, compliance with all applicable terms of this License, including the purpose, development-product, multi-platform, service-use, redistribution, and notice restrictions.
+1.13. "Source Code Form"
+    means the form of the work preferred for making modifications.
 
-2. DEFINITIONS
+1.14. "You" (or "Your")
+    means an individual or a legal entity exercising rights under this
+    License. For legal entities, "You" includes any entity that
+    controls, is controlled by, or is under common control with You. For
+    purposes of this definition, "control" means (a) the power, direct
+    or indirect, to cause the direction or management of such entity,
+    whether by contract or otherwise, or (b) ownership of more than
+    fifty percent (50%) of the outstanding shares or beneficial
+    ownership of such entity.
 
-2.1. “PulseSync Materials” means source code, scripts, configuration files, build tooling, templates, examples, documentation, assets, and other copyrightable materials that:
-(a) are contained in a repository, package, SDK, template, release, or other distribution to which this License is attached;
-(b) are provided by the Licensor or otherwise lawfully distributed by the Licensor under this License; and
-(c) are not expressly identified as third-party materials governed by another license.
+2. License Grants and Conditions
+--------------------------------
 
-2.2. “Derived PulseSync Materials” means copyrightable portions of any modification, adaptation, translation, port, refactoring, transformation, derivative work, or other material that is based on PulseSync Materials and retains, reproduces, adapts, or incorporates protected expression from the PulseSync Materials.
+2.1. Grants
 
-2.3. A change of programming language, file structure, identifier names, formatting, module boundaries, build system, packaging, minification, bundling, transpilation, code generation, automated transformation, or AI-assisted transformation does not by itself prevent material from being Derived PulseSync Materials where protected expression from the PulseSync Materials remains incorporated or adapted.
+Each Contributor hereby grants You a world-wide, royalty-free,
+non-exclusive license:
 
-2.4. “Developer Code” means original copyrightable code and materials independently created by You that do not reproduce, adapt, translate, or otherwise incorporate protected expression from the PulseSync Materials.
+(a) under intellectual property rights (other than patent or trademark)
+    Licensable by such Contributor to use, reproduce, make available,
+    modify, display, perform, distribute, and otherwise exploit its
+    Contributions, either on an unmodified basis, with Modifications, or
+    as part of a Larger Work; and
 
-2.5. “PulseSync Addon” means software that:
-(a) is designed to operate in, through, or in direct connection with PulseSync using an addon, plugin, extension, integration, SDK, API, or other mechanism intended for PulseSync;
-(b) provides PulseSync-specific functionality directly to users of PulseSync or directly supports that functionality; and
-(c) uses the PulseSync Materials or Derived PulseSync Materials only to the extent reasonably necessary for that PulseSync-specific functionality.
+(b) under Patent Claims of such Contributor to make, use, sell, offer
+    for sale, have made, import, and otherwise transfer either its
+    Contributions or its Contributor Version.
 
-2.6. For purposes of this License, software is not considered a PulseSync Addon merely because it is technically compatible with PulseSync, can communicate with PulseSync, contains a nominal, incidental, dormant, or technically unnecessary PulseSync integration, imports PulseSync interfaces, or presents itself as a PulseSync addon while its relevant use of the PulseSync Materials serves an otherwise unrelated product.
+2.2. Effective Date
 
-2.7. “PulseSync Integration Layer” means the logically identifiable portion of multi-platform software whose specific function is to implement integration with PulseSync and which can reasonably be distinguished from the software’s shared core and integrations with other platforms.
+The licenses granted in Section 2.1 with respect to any Contribution
+become effective for each Contribution on the date the Contributor first
+distributes such Contribution.
 
-2.8. “Development Product” means a reusable SDK, framework, library, addon template, starter template, starter kit, boilerplate, toolkit, code generator, scaffolding system, reusable development platform, or substantially similar product whose primary purpose is to facilitate development of other software rather than to provide end-user addon functionality.
+2.3. Limitations on Grant Scope
 
-2.9. “Authorized Purpose” means the development, testing, building, maintenance, operation, distribution, licensing, and commercial exploitation of PulseSync Addons in accordance with this License.
+The licenses granted in this Section 2 are the only rights granted under
+this License. No additional rights or licenses will be implied from the
+distribution or licensing of Covered Software under this License.
+Notwithstanding Section 2.1(b) above, no patent license is granted by a
+Contributor:
 
-2.10. “You” means the individual or legal entity exercising rights granted by this License.
+(a) for any code that a Contributor has removed from Covered Software;
+    or
 
-3. LICENSE GRANT
+(b) for infringements caused by: (i) Your and any other third party's
+    modifications of Covered Software, or (ii) the combination of its
+    Contributions with other software (except as part of its Contributor
+    Version); or
 
-3.1. Subject to full compliance with this License, the Licensor grants You a worldwide, simple (non-exclusive), royalty-free right to use the PulseSync Materials and Derived PulseSync Materials solely for the Authorized Purpose and for the term stated in Section 15.
-
-3.2. Within the Authorized Purpose, You may:
-(a) reproduce the PulseSync Materials;
-(b) modify, adapt, translate, refactor, process, and otherwise alter the PulseSync Materials;
-(c) create Derived PulseSync Materials;
-(d) compile, bundle, package, and build the PulseSync Materials and Derived PulseSync Materials;
-(e) incorporate the PulseSync Materials and Derived PulseSync Materials into a PulseSync Addon;
-(f) distribute such an addon in source, object, compiled, bundled, or packaged form;
-(g) make such an addon available through repositories, addon catalogs, marketplaces, websites, or direct distribution;
-(h) use the PulseSync Materials internally for development and testing of such an addon; and
-(i) charge fees for, sell, license, or otherwise commercially exploit such an addon.
-
-3.3. A PulseSync Addon may be free, commercial, open-source, source-available, closed-source, or proprietary.
-
-3.4. This License does not require disclosure of the source code of Developer Code.
-
-3.5. No royalty or license fee is payable solely by reason of exercising rights expressly granted under this Section.
-
-3.6. No right is granted except as expressly stated in this License or required by mandatory applicable law.
-
-4. PURPOSE RESTRICTION AND UNRELATED SOFTWARE
-
-4.1. PulseSync Materials and Derived PulseSync Materials may be used only for the Authorized Purpose.
-
-4.2. You may not use, reproduce, modify, adapt, incorporate, deploy, distribute, sublicense, make available, or otherwise exploit PulseSync Materials or Derived PulseSync Materials as part of software whose relevant use of those materials is not reasonably necessary to provide or support functionality of a PulseSync Addon.
-
-4.3. Without the Licensor’s prior written permission, PulseSync Materials and Derived PulseSync Materials may not be used in or for an unrelated application, desktop client, mobile client, web application, software platform, plugin system, addon system, library, framework, SDK, template, toolkit, service, or other software product except to the limited extent expressly permitted for multi-platform software under Section 6.
-
-4.4. The addition of nominal, incidental, token, dormant, or technically unnecessary PulseSync compatibility does not convert unrelated software into a PulseSync Addon.
-
-5. DEVELOPMENT PRODUCTS
-
-5.1. The right to create and distribute PulseSync Addons does not include the right to redistribute PulseSync Materials or Derived PulseSync Materials as a standalone or competing Development Product.
-
-5.2. Without the Licensor’s prior written permission, You may not publish, distribute, sell, license, or make available PulseSync Materials or Derived PulseSync Materials as an alternative or competing SDK, framework, library, addon template, starter template, starter kit, boilerplate, toolkit, code generator, scaffolding system, reusable development platform, or substantially similar Development Product, even if that Development Product is intended exclusively for development for PulseSync.
-
-5.3. You may modify PulseSync Materials for Your own internal development workflow and may maintain private development tooling, provided that such tooling is not distributed as a Development Product.
-
-5.4. You may publish the source code of a specific PulseSync Addon even where it was initially created from a PulseSync template, provided that the repository or distribution is presented and maintained as that specific addon rather than as a reusable Development Product.
-
-6. MULTI-PLATFORM SOFTWARE
-
-6.1. Developer Code may be designed for, shared with, or reused across PulseSync and other platforms.
-
-6.2. In multi-platform software, PulseSync Materials and Derived PulseSync Materials may be included only within the PulseSync Integration Layer and only to the extent reasonably necessary to implement or support PulseSync-specific functionality.
-
-6.3. PulseSync Materials and Derived PulseSync Materials may not be moved into, incorporated into, or used as the basis of a shared core, generic abstraction layer, common framework, common SDK, or integration layer for another platform.
-
-6.4. Code that is independently created as Developer Code may remain in a shared core and may be licensed or reused by You without restriction under this License.
-
-6.5. If PulseSync-specific code and shared code are technically bundled together, the absence of separate physical files does not remove the requirements of this Section. The relevant PulseSync-derived portions must remain logically attributable solely to PulseSync-specific functionality.
-
-7. HOSTED SERVICES, BACKENDS, AND NETWORK USE
-
-7.1. You may operate a backend, hosted component, or network service containing PulseSync Materials or Derived PulseSync Materials only where that component is reasonably necessary to provide or support functionality of one or more PulseSync Addons.
-
-7.2. PulseSync Materials and Derived PulseSync Materials may not be used to create or operate a general-purpose, standalone, or unrelated SaaS product, hosted API, cloud platform, backend service, developer service, or network service.
-
-7.3. You may not expose PulseSync Materials or Derived PulseSync Materials through an API, hosted execution environment, code-generation service, remote development service, or equivalent mechanism in a manner that permits third parties to use their protected expression for purposes outside the Authorized Purpose.
-
-7.4. Merely keeping PulseSync Materials on servers rather than distributing copies does not expand the permissions granted under this License.
-
-8. OWNERSHIP AND DEVELOPER CODE
-
-8.1. The Licensor retains the exclusive rights and other intellectual-property rights held by the Licensor in the PulseSync Materials.
-
-8.2. Modification of PulseSync Materials does not transfer ownership of the original PulseSync Materials to You.
-
-8.3. Subject to the Licensor’s rights in PulseSync Materials and Derived PulseSync Materials, You retain the rights You otherwise hold in Developer Code and in independently created original contributions.
-
-8.4. The use, distribution, or commercial exploitation of a PulseSync Addon does not by itself transfer to the Licensor ownership of Your Developer Code.
-
-8.5. You may apply any license or contractual terms to Developer Code, provided that such terms do not purport to grant rights in PulseSync Materials or Derived PulseSync Materials beyond this License.
-
-9. INDEPENDENT DEVELOPMENT AND UNPROTECTED ELEMENTS
-
-9.1. This License does not prohibit independently developed software that performs similar or equivalent functions where such software is created without reproduction, adaptation, translation, or other use of protected expression from PulseSync Materials.
-
-9.2. Nothing in this License claims exclusive rights in ideas, concepts, principles, methods, processes, systems, ways of solving technical or organizational problems, facts, programming languages, or other elements that are not protected by applicable copyright law.
-
-9.3. Similarity of functionality, behavior, protocol, interface concept, or result does not by itself establish that software contains PulseSync Materials or Derived PulseSync Materials.
-
-9.4. This Section does not limit any rights that may separately exist under patent, trademark, trade-secret, unfair-competition, contractual, or other applicable law.
-
-10. DISTRIBUTION AND NOTICES
-
-10.1. If You distribute PulseSync Materials or Derived PulseSync Materials in source-code form, You must retain:
-(a) the applicable copyright notice; and
-(b) a complete copy of this License or a clear reference to the location where the complete License can be obtained.
-
-10.2. If You distribute a compiled, bundled, or packaged PulseSync Addon containing PulseSync Materials or Derived PulseSync Materials, You must include a reasonably accessible notice substantially identifying that portions of the addon use materials licensed under the PulseSync Addon Development License 1.1.
-
-10.3. The notice required under Section 10.2 may be placed in a LICENSE, NOTICE, THIRD-PARTY-NOTICES, documentation, package metadata, an “About” section, or another location reasonably accessible to recipients.
-
-10.4. The notice requirement does not imply that Developer Code is owned by the Licensor or licensed under this License.
-
-10.5. You are not required to identify every individual line or file derived from PulseSync Materials.
-
-10.6. You may remove example names, placeholders, demonstration content, and template-specific presentation elements when creating Your addon, subject to Section 13.
-
-11. DOWNSTREAM RECIPIENTS AND SUBLICENSING
-
-11.1. You may distribute lawful copies of a PulseSync Addon to end users and other recipients in accordance with this License.
-
-11.2. You may grant recipients rights in Developer Code under terms of Your choosing.
-
-11.3. You may not grant recipients rights in PulseSync Materials or Derived PulseSync Materials beyond the scope of this License.
-
-11.4. A recipient wishing to modify, extract, reuse, or redistribute PulseSync Materials or Derived PulseSync Materials must independently comply with this License or obtain separate permission from the Licensor.
-
-11.5. Nothing in this License requires an end user to cease ordinary lawful use of a previously obtained PulseSync Addon solely because its distributor later loses rights under this License.
-
-12. THIRD-PARTY MATERIALS
-
-12.1. Third-party software, libraries, packages, assets, documentation, or other materials remain governed by their respective licenses and are not relicensed under this License merely because they appear in the same repository, package, dependency tree, build, or distribution.
-
-12.2. You are responsible for complying with applicable third-party license terms.
-
-12.3. In case of conflict, a license expressly applicable to identified third-party material governs that material.
-
-13. NAMES, LOGOS, AND DESIGNATIONS
-
-13.1. This License does not grant a general license to trademarks, service marks, logos, domain names, product names, or other protected designations associated with PulseSync.
-
-13.2. You may use the word “PulseSync” in a reasonable descriptive manner to state that Your addon is intended for, built for, or compatible with PulseSync.
-
-13.3. Without separate authorization, You may not represent or imply that Your addon, Development Product, service, organization, or repository is official, endorsed, certified, sponsored, or developed by the Licensor.
-
-13.4. Without separate authorization, You may not use PulseSync names, logos, or branding in a manner reasonably likely to cause confusion regarding origin, sponsorship, control, or affiliation.
-
-13.5. Nothing in this Section prevents truthful nominative or descriptive use to the extent required or permitted by applicable law.
-
-14. CONTRIBUTIONS TO OFFICIAL PULSESYNC REPOSITORIES
-
-14.1. “Contribution” means copyrightable code, documentation, or other material intentionally submitted by You through a pull request, commit, patch, or other mechanism with the clear purpose of inclusion in an official repository controlled by the Licensor. Bug reports, feature requests, general discussion, and ideas submitted without copyrightable implementation are not Contributions for purposes of this Section.
-
-14.2. If no separate contributor agreement applies, by submitting a Contribution You represent that You have sufficient rights to make the Contribution and grant the rights stated below.
-
-14.3. You grant the Licensor, for the entire term of the applicable exclusive rights and throughout the world, a royalty-free, simple (non-exclusive) license to reproduce, modify, adapt, translate, process, integrate, distribute, make available, commercialize, and otherwise use the Contribution as part of PulseSync software, addons, SDKs, templates, documentation, services, or related materials.
-
-14.4. The license under Section 14.3 includes the right to sublicense and to distribute the Contribution under this License or under other licensing terms selected by the Licensor.
-
-14.5. Submission of a Contribution does not itself transfer ownership of Your exclusive rights. Any assignment of exclusive rights requires a separate agreement where required by applicable law.
-
-15. TERM, TERRITORY, AND TERMINATION
-
-15.1. The territory of this License is the entire world.
-
-15.2. This License is granted for the entire term of the exclusive right applicable to the relevant PulseSync Materials, unless the rights granted to You terminate earlier in accordance with this License or mandatory applicable law.
-
-15.3. This License is royalty-free unless the Licensor and You separately agree in writing to additional paid rights or services.
-
-15.4. Your rights under this License cease to the extent permitted by applicable law upon a material breach of this License.
-
-15.5. Where a breach is capable of cure, rights granted under this License are reinstated if, within thirty (30) calendar days after You become aware of the breach or receive written notice of it, whichever occurs first, You cease the violating conduct and remedy the breach to the extent reasonably possible.
-
-15.6. Automatic reinstatement under Section 15.5 does not apply to a substantially similar intentional material breach by the same licensee after the Licensor has expressly notified that licensee that future substantially similar breaches will not qualify for automatic reinstatement.
-
-15.7. Nothing in this Section limits any right available to the Licensor under Article 1286.1 or other mandatory provisions of the Civil Code of the Russian Federation.
-
-16. EARLIER VERSIONS AND PREVIOUS LICENSES
-
-16.1. This License applies only to versions, revisions, files, and other materials that are expressly distributed under the PulseSync Addon Development License 1.1.
-
-16.2. Nothing in this License retroactively revokes, narrows, or modifies rights validly granted under a license that previously applied to a specific earlier version of material.
-
-16.3. Material previously distributed under the MIT License remains usable under the MIT License to the extent that the particular version relied upon was validly distributed under that license.
-
-16.4. New code, modifications, additions, and revisions first distributed only under this License are not licensed under the MIT License merely because they share history, structure, interfaces, ancestry, or repository lineage with earlier MIT-licensed material.
-
-16.5. A person relying on an earlier license bears responsibility for identifying the particular version or material on which that reliance is based.
-
-17. NO RIGHTS TO OTHER PULSESYNC COMPONENTS
-
-17.1. This License applies only to PulseSync Materials expressly distributed under it.
-
-17.2. It does not grant rights in unpublished, confidential, proprietary, or separately licensed PulseSync components, private source code, credentials, authentication systems, private APIs, databases, backend infrastructure, or services.
-
-17.3. Access to PulseSync services may be subject to separate terms, permissions, and technical restrictions.
-
-18. PATENTS
-
-18.1. No patent rights or patent licenses are granted under this License except as expressly stated in a separate written agreement or to the extent a right cannot lawfully be withheld under mandatory applicable law.
-
-19. WARRANTY DISCLAIMER
-
-19.1. TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE PULSESYNC MATERIALS AND DERIVED PULSESYNC MATERIALS ARE PROVIDED “AS IS” AND “AS AVAILABLE”, WITHOUT WARRANTIES, REPRESENTATIONS, OR CONDITIONS OF ANY KIND, WHETHER EXPRESS, IMPLIED, OR STATUTORY.
-
-19.2. TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE LICENSOR DISCLAIMS WARRANTIES INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, ACCURACY, RELIABILITY, SECURITY, AVAILABILITY, COMPATIBILITY, AND NON-INFRINGEMENT.
-
-19.3. THE LICENSOR DOES NOT WARRANT THAT THE MATERIALS WILL BE ERROR-FREE, SECURE, CONTINUOUSLY MAINTAINED, OR COMPATIBLE WITH ANY PARTICULAR VERSION OF PULSESYNC OR THIRD-PARTY SOFTWARE.
-
-19.4. Nothing in this Section excludes or limits a warranty, right, or liability that cannot lawfully be excluded or limited.
-
-20. LIMITATION OF LIABILITY
-
-20.1. TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE LICENSOR SHALL NOT BE LIABLE FOR INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY, OR PUNITIVE DAMAGES, OR FOR LOSS OF PROFITS, REVENUE, DATA, GOODWILL, BUSINESS OPPORTUNITY, OR BUSINESS INTERRUPTION, ARISING OUT OF OR IN CONNECTION WITH THE PULSESYNC MATERIALS, DERIVED PULSESYNC MATERIALS, OR THIS LICENSE.
-
-20.2. Nothing in this Section excludes or limits liability to the extent such exclusion or limitation is prohibited by applicable law.
-
-21. GOVERNING LAW AND DISPUTES
-
-21.1. This License, its interpretation, validity, performance, and legal relations arising out of or in connection with it are governed by the substantive law of the Russian Federation, without regard to conflict-of-laws rules, to the extent permitted by applicable law.
-
-21.2. Disputes arising out of or in connection with this License shall be resolved by competent courts determined in accordance with applicable procedural law unless the parties validly agree otherwise.
-
-22. LANGUAGE AND INTERPRETATION
-
-22.1. This License is published by the Licensor in Russian and English. Both language versions are official versions of this License.
-
-22.2. In the event of any discrepancy, inconsistency, ambiguity, or difference in interpretation between the Russian-language and English-language versions, the Russian-language version shall prevail to the extent permitted by applicable law.
-
-22.3. The Russian-language version is published in the file LICENSE.ru.md.
-
-23. SEVERABILITY
-
-23.1. If any provision of this License is found invalid, unlawful, or unenforceable, that provision shall be applied to the maximum extent permitted by applicable law.
-
-23.2. The invalidity or unenforceability of one provision does not affect the remaining provisions to the extent they can continue to operate independently.
-
-24. NO WAIVER
-
-24.1. A failure or delay by the Licensor in exercising a right or remedy does not constitute a waiver of that right or remedy.
-
-24.2. A waiver in one instance does not constitute a waiver in another instance.
-
-25. ADDITIONAL PERMISSIONS AND SEPARATE AGREEMENTS
-
-25.1. The Licensor may grant additional rights, exceptions, or commercial permissions by separate written agreement.
-
-25.2. An exception granted to one person does not apply to another person unless expressly stated.
-
-25.3. Where a separate written agreement between the Licensor and You expressly governs the same PulseSync Materials, that agreement prevails to the extent of an express conflict.
-
-26. RESERVATION OF RIGHTS AND CLASSIFICATION
-
-26.1. Except for rights expressly granted by this License or mandatory applicable law, all rights are reserved.
-
-26.2. Public accessibility of source code does not itself grant rights beyond those stated in this License.
-
-26.3. Because this License contains purpose-based and development-product restrictions, it is a source-available license and is not intended to qualify as an Open Source Initiative approved open-source license.
-
-END OF PULSESYNC ADDON DEVELOPMENT LICENSE 1.1
+(c) under Patent Claims infringed by Covered Software in the absence of
+    its Contributions.
+
+This License does not grant any rights in the trademarks, service marks,
+or logos of any Contributor (except as may be necessary to comply with
+the notice requirements in Section 3.4).
+
+2.4. Subsequent Licenses
+
+No Contributor makes additional grants as a result of Your choice to
+distribute the Covered Software under a subsequent version of this
+License (see Section 10.2) or under the terms of a Secondary License (if
+permitted under the terms of Section 3.3).
+
+2.5. Representation
+
+Each Contributor represents that the Contributor believes its
+Contributions are its original creation(s) or it has sufficient rights
+to grant the rights to its Contributions conveyed by this License.
+
+2.6. Fair Use
+
+This License is not intended to limit any rights You have under
+applicable copyright doctrines of fair use, fair dealing, or other
+equivalents.
+
+2.7. Conditions
+
+Sections 3.1, 3.2, 3.3, and 3.4 are conditions of the licenses granted
+in Section 2.1.
+
+3. Responsibilities
+-------------------
+
+3.1. Distribution of Source Form
+
+All distribution of Covered Software in Source Code Form, including any
+Modifications that You create or to which You contribute, must be under
+the terms of this License. You must inform recipients that the Source
+Code Form of the Covered Software is governed by the terms of this
+License, and how they can obtain a copy of this License. You may not
+attempt to alter or restrict the recipients' rights in the Source Code
+Form.
+
+3.2. Distribution of Executable Form
+
+If You distribute Covered Software in Executable Form then:
+
+(a) such Covered Software must also be made available in Source Code
+    Form, as described in Section 3.1, and You must inform recipients of
+    the Executable Form how they can obtain a copy of such Source Code
+    Form by reasonable means in a timely manner, at a charge no more
+    than the cost of distribution to the recipient; and
+
+(b) You may distribute such Executable Form under the terms of this
+    License, or sublicense it under different terms, provided that the
+    license for the Executable Form does not attempt to limit or alter
+    the recipients' rights in the Source Code Form under this License.
+
+3.3. Distribution of a Larger Work
+
+You may create and distribute a Larger Work under terms of Your choice,
+provided that You also comply with the requirements of this License for
+the Covered Software. If the Larger Work is a combination of Covered
+Software with a work governed by one or more Secondary Licenses, and the
+Covered Software is not Incompatible With Secondary Licenses, this
+License permits You to additionally distribute such Covered Software
+under the terms of such Secondary License(s), so that the recipient of
+the Larger Work may, at their option, further distribute the Covered
+Software under the terms of either this License or such Secondary
+License(s).
+
+3.4. Notices
+
+You may not remove or alter the substance of any license notices
+(including copyright notices, patent notices, disclaimers of warranty,
+or limitations of liability) contained within the Source Code Form of
+the Covered Software, except that You may alter any license notices to
+the extent required to remedy known factual inaccuracies.
+
+3.5. Application of Additional Terms
+
+You may choose to offer, and to charge a fee for, warranty, support,
+indemnity or liability obligations to one or more recipients of Covered
+Software. However, You may do so only on Your own behalf, and not on
+behalf of any Contributor. You must make it absolutely clear that any
+such warranty, support, indemnity, or liability obligation is offered by
+You alone, and You hereby agree to indemnify every Contributor for any
+liability incurred by such Contributor as a result of warranty, support,
+indemnity or liability terms You offer. You may include additional
+disclaimers of warranty and limitations of liability specific to any
+jurisdiction.
+
+4. Inability to Comply Due to Statute or Regulation
+---------------------------------------------------
+
+If it is impossible for You to comply with any of the terms of this
+License with respect to some or all of the Covered Software due to
+statute, judicial order, or regulation then You must: (a) comply with
+the terms of this License to the maximum extent possible; and (b)
+describe the limitations and the code they affect. Such description must
+be placed in a text file included with all distributions of the Covered
+Software under this License. Except to the extent prohibited by statute
+or regulation, such description must be sufficiently detailed for a
+recipient of ordinary skill to be able to understand it.
+
+5. Termination
+--------------
+
+5.1. The rights granted under this License will terminate automatically
+if You fail to comply with any of its terms. However, if You become
+compliant, then the rights granted under this License from a particular
+Contributor are reinstated (a) provisionally, unless and until such
+Contributor explicitly and finally terminates Your grants, and (b) on an
+ongoing basis, if such Contributor fails to notify You of the
+non-compliance by some reasonable means prior to 60 days after You have
+come back into compliance. Moreover, Your grants from a particular
+Contributor are reinstated on an ongoing basis if such Contributor
+notifies You of the non-compliance by some reasonable means, this is the
+first time You have received notice of non-compliance with this License
+from such Contributor, and You become compliant prior to 30 days after
+Your receipt of the notice.
+
+5.2. If You initiate litigation against any entity by asserting a patent
+infringement claim (excluding declaratory judgment actions,
+counter-claims, and cross-claims) alleging that a Contributor Version
+directly or indirectly infringes any patent, then the rights granted to
+You by any and all Contributors for the Covered Software under Section
+2.1 of this License shall terminate.
+
+5.3. In the event of termination under Sections 5.1 or 5.2 above, all
+end user license agreements (excluding distributors and resellers) which
+have been validly granted by You or Your distributors under this License
+prior to termination shall survive termination.
+
+************************************************************************
+*                                                                      *
+*  6. Disclaimer of Warranty                                           *
+*  -------------------------                                           *
+*                                                                      *
+*  Covered Software is provided under this License on an "as is"       *
+*  basis, without warranty of any kind, either expressed, implied, or  *
+*  statutory, including, without limitation, warranties that the       *
+*  Covered Software is free of defects, merchantable, fit for a        *
+*  particular purpose or non-infringing. The entire risk as to the     *
+*  quality and performance of the Covered Software is with You.        *
+*  Should any Covered Software prove defective in any respect, You     *
+*  (not any Contributor) assume the cost of any necessary servicing,   *
+*  repair, or correction. This disclaimer of warranty constitutes an   *
+*  essential part of this License. No use of any Covered Software is   *
+*  authorized under this License except under this disclaimer.         *
+*                                                                      *
+************************************************************************
+
+************************************************************************
+*                                                                      *
+*  7. Limitation of Liability                                          *
+*  --------------------------                                          *
+*                                                                      *
+*  Under no circumstances and under no legal theory, whether tort      *
+*  (including negligence), contract, or otherwise, shall any           *
+*  Contributor, or anyone who distributes Covered Software as          *
+*  permitted above, be liable to You for any direct, indirect,         *
+*  special, incidental, or consequential damages of any character      *
+*  including, without limitation, damages for lost profits, loss of    *
+*  goodwill, work stoppage, computer failure or malfunction, or any    *
+*  and all other commercial damages or losses, even if such party      *
+*  shall have been informed of the possibility of such damages. This   *
+*  limitation of liability shall not apply to liability for death or   *
+*  personal injury resulting from such party's negligence to the       *
+*  extent applicable law prohibits such limitation. Some               *
+*  jurisdictions do not allow the exclusion or limitation of           *
+*  incidental or consequential damages, so this exclusion and          *
+*  limitation may not apply to You.                                    *
+*                                                                      *
+************************************************************************
+
+8. Litigation
+-------------
+
+Any litigation relating to this License may be brought only in the
+courts of a jurisdiction where the defendant maintains its principal
+place of business and such litigation shall be governed by laws of that
+jurisdiction, without reference to its conflict-of-law provisions.
+Nothing in this Section shall prevent a party's ability to bring
+cross-claims or counter-claims.
+
+9. Miscellaneous
+----------------
+
+This License represents the complete agreement concerning the subject
+matter hereof. If any provision of this License is held to be
+unenforceable, such provision shall be reformed only to the extent
+necessary to make it enforceable. Any law or regulation which provides
+that the language of a contract shall be construed against the drafter
+shall not be used to construe this License against a Contributor.
+
+10. Versions of the License
+---------------------------
+
+10.1. New Versions
+
+Mozilla Foundation is the license steward. Except as provided in Section
+10.3, no one other than the license steward has the right to modify or
+publish new versions of this License. Each version will be given a
+distinguishing version number.
+
+10.2. Effect of New Versions
+
+You may distribute the Covered Software under the terms of the version
+of the License under which You originally received the Covered Software,
+or under the terms of any subsequent version published by the license
+steward.
+
+10.3. Modified Versions
+
+If you create software not governed by this License, and you want to
+create a new license for such software, you may create and use a
+modified version of this License if you rename the license and remove
+any references to the name of the license steward (except to note that
+such modified license differs from this License).
+
+10.4. Distributing Source Code Form that is Incompatible With Secondary
+Licenses
+
+If You choose to distribute Source Code Form that is Incompatible With
+Secondary Licenses under the terms of this version of the License, the
+notice described in Exhibit B of this License must be attached.
+
+Exhibit A - Source Code Form License Notice
+-------------------------------------------
+
+  This Source Code Form is subject to the terms of the Mozilla Public
+  License, v. 2.0. If a copy of the MPL was not distributed with this
+  file, You can obtain one at https://mozilla.org/MPL/2.0/.
+
+If it is not possible or desirable to put the notice in a particular
+file, then You may include the notice in a location (such as a LICENSE
+file in a relevant directory) where a recipient would be likely to look
+for such a notice.
+
+You may add additional accurate notices of copyright ownership.
+
+Exhibit B - "Incompatible With Secondary Licenses" Notice
+---------------------------------------------------------
+
+  This Source Code Form is "Incompatible With Secondary Licenses", as
+  defined by the Mozilla Public License, v. 2.0.

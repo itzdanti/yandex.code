@@ -1,0 +1,32 @@
+[package]
+name = "yandex-code-server"
+version = "0.1.0"
+edition = "2024"
+description = "Yandex.Code Server - local AI proxy for the Yandex.Code PulseSync addon"
+license = "MPL-2.0"
+
+[[bin]]
+name = "yandex-code-server"
+path = "src/main.rs"
+
+[dependencies]
+axum = "0.8"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "net"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+reqwest = { version = "0.13", default-features = false, features = ["json", "rustls", "charset", "http2", "system-proxy"] }
+tower-http = { version = "0.7", features = ["cors"] }
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.101", features = [
+    "Win32_Foundation",
+    "Win32_Graphics_Gdi",
+    "Win32_System_LibraryLoader",
+    "Win32_UI_Shell",
+    "Win32_UI_WindowsAndMessaging",
+] }
+
+[profile.release]
+opt-level = "s"
+lto = true
+strip = true
